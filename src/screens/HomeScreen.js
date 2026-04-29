@@ -1,5 +1,5 @@
 
-import { FlatList } from "react-native";
+import { FlatList, Text } from "react-native";
 import { PizzaItem } from '../components/PizzaItem';
 import pizzas from '../data/dados';
 
@@ -11,11 +11,13 @@ import pizzas from '../data/dados';
         keyExtractor={(item) => item.id}
         renderItem={({ item }) => (
          <PizzaItem
-            nome={item.nome}
-            preco={item.preco}
+            pizza={item}
             onPress={()=> navigation.navigate('Details', {pizza : item})}
          />
         )}
+        ListEmptyComponent={
+         <Text>Nenhuma Pizza Encontrada</Text>
+        }
         />
 
 
