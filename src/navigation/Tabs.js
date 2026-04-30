@@ -11,7 +11,7 @@ export function Tabs() {
     return (
      
         <Tab.Navigator>
-          <Tab.Screen name="Home" component={HomeStack}/>
+          <Tab.Screen name="Home" component={HomeStack} options={{headerShown:false}}/>
             <Tab.Screen name="Contact" component= {ContactScreen}/>
             <Tab.Screen name="Profile" component= {ProfileScreen}/>
         </Tab.Navigator>
